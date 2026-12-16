@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#79d9ee">
+    <meta name="description" content="A bright, simple Flappy Bird-style arcade game. Tap or press Space to fly.">
+    <title>Flappy Bird — Sky Hop</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Sky Hop home"><span class="brand-icon" aria-hidden="true">✦</span> SKY HOP</a>
+        <span class="game-label">A tiny sky adventure</span>
+      </header>
+      <section class="game-panel" aria-label="Sky Hop game">
+        <canvas id="game" width="480" height="640" aria-label="Game area. Tap, click, or press Space to flap and fly through the pipes." role="img"></canvas>
+        <div class="game-hint" id="hint">TAP OR PRESS SPACE TO FLAP</div>
+      </section>
+      <footer class="footer">
+        <span>Fly through the gaps. Don't bonk!</span>
+        <span class="controls"><kbd>SPACE</kbd> / <kbd>↑</kbd> / TAP</span>
+      </footer>
+      <p class="sr-only" id="game-status" aria-live="polite">Ready to play. Tap, click, or press Space to start.</p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@700;800;900&display=swap');
+
+:root {
+  color-scheme: light;
+  font-family: 'Nunito', 'Trebuchet MS', sans-serif;
+  color: #174355;
+  background: #eaf9fa;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  background:
+    radial-gradient(ellipse at 18% 20%, rgba(255,255,255,.92), transparent 34%),
+    radial-gradient(ellipse at 85% 85%, rgba(191,239,231,.7), transparent 38%),
+    #eaf9fa;
+}
+
+.game-shell { width: min(100%, 520px); }
+.topbar, .footer { display: flex; align-items: center; justify-content: space-between; }
+.topbar { padding: 0 6px 14px; }
+.brand { color: #174355; text-decoration: none; font-size: 15px; font-weight: 900; letter-spacing: .12em; }
+.brand-icon { color: #f2a938; margin-right: 7px; }
+.game-label, .footer { color: #618391; font-size: 12px; font-weight: 800; letter-spacing: .04em; }
+.game-panel {
+  position: relative;
+  overflow: hidden;
+  border: 5px solid white;
+  border-radius: 22px;
+  background: #79d9ee;
+  box-shadow: 0 20px 55px rgba(30, 101, 117, .17), 0 4px 12px rgba(30, 101, 117, .08);
+  line-height: 0;
+}
+canvas { display: block; width: 100%; height: auto; touch-action: manipulation; cursor: pointer; }
+.game-hint {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(32, 90, 111, .7);
+  font: 500 10px 'DM Mono', monospace;
+  letter-spacing: .12em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.footer { padding: 14px 6px 0; }
+.controls { display: flex; align-items: center; gap: 5px; }
+kbd { padding: 4px 6px; border: 1px solid #c5e1e4; border-radius: 5px; background: rgba(255,255,255,.6); color: #416d7a; font: 500 9px 'DM Mono', monospace; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+@media (max-width: 420px) {
+  body { padding: 12px 10px; }
+  .topbar { padding-bottom: 10px; }
+  .footer { font-size: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
